@@ -206,6 +206,33 @@ export const DataProvider = (props) => {
       },
     ]);
   
+    const [shipmentTrackingData, setShipmentTrackingData] = useState([
+      {
+        id: 'SHP-1001',
+        status: 'In Transit',
+        estimatedDelivery: 'May 20, 2026',
+        lastUpdate: 'May 16, 2026 09:42 AM',
+      },
+      {
+        id: 'SHP-1002',
+        status: 'Delivered',
+        estimatedDelivery: 'May 15, 2026',
+        lastUpdate: 'May 15, 2026 03:18 PM',
+      },
+      {
+        id: 'SHP-1003',
+        status: 'Delayed',
+        estimatedDelivery: 'May 18, 2026',
+        lastUpdate: 'May 16, 2026 07:05 AM',
+      },
+      {
+        id: 'SHP-1004',
+        status: 'In Transit',
+        estimatedDelivery: 'May 22, 2026',
+        lastUpdate: 'May 16, 2026 11:20 AM',
+      },
+    ]);
+
     const [dailyShipments, setDailyShipments] = useState([
       {
         id: 1,
@@ -278,6 +305,10 @@ export const DataProvider = (props) => {
         ],
         logData,
         setLogData,
+        shipmentTracking:[
+          shipmentTrackingData,
+          setShipmentTrackingData
+        ],
         daily:[
           dailyShipments,
           setDailyShipments
