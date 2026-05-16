@@ -20,7 +20,7 @@ const VehiclesModal = () => {
             </div>
             <div className='text-center'>
                 <h2 className='font-bold dark:font-medium text-xl text-slate-800 dark:text-white'> {searching ? 'Tracking Vehicle' : 'Location Found'} </h2>
-                <p className='text-xs text-slate-500 dark:text-slate-400'> {searching ? 'Please hold on. Locating vehicle on IPI Network.' : 'Vehicle has been successfully located.'}</p>
+                <p className='text-xs text-slate-500 dark:text-slate-400'> {searching ? 'Please hold on. Locating vehicle on KUEHNE+NAGEL Network.' : 'Vehicle has been successfully located.'}</p>
             </div>
             <div className={`flex items-center my-10 ${searching ? 'md:h-40' : ''}`}>
                 <div className='w-full flex flex-wrap justify-between'>
