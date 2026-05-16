@@ -16,7 +16,7 @@ export default function Home() {
       <TopNav/>
 
       <section className="mt-2">
-        <h2 className="text-3xl font-bold text-slate-800 dark:text-white"> Good Evening, {user.name}</h2>
+        <h2 className="text-3xl font-bold text-slate-800 dark:text-white"> Good Morning, {user.name}</h2>
         <p className="my-1 text-slate-600 text-sm dark:text-white">
           Glad to have you back, here&#39;s an overview of your operations today
         </p>
