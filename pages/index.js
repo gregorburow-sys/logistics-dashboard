@@ -16,6 +16,9 @@ export default function Home() {
       <TopNav/>
 
       <section className="mt-2">
+        <span className="inline-block text-xs font-medium uppercase tracking-wide text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-1 rounded mb-2">
+          Kuehne+Nagel Logistics
+        </span>
         <h2 className="text-3xl font-bold text-slate-800 dark:text-white"> Good Evening, {user.name}</h2>
         <p className="my-1 text-slate-600 text-sm dark:text-white">
           Glad to have you back, here&#39;s an overview of your operations today
