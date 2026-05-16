@@ -6,6 +6,7 @@ import {GiCargoShip} from 'react-icons/gi'
 import { MdSupport, MdClose } from 'react-icons/md'
 import {SiGoogleanalytics} from 'react-icons/si'
 import {HiCreditCard} from 'react-icons/hi'
+import {FaChartLine} from 'react-icons/fa'
 import {AiTwotoneSetting} from 'react-icons/ai'
 import NavLink from './nav-link';
 import { DataContext } from '../utilities/DataContext';
@@ -93,6 +94,13 @@ const SideNav = () => {
           navIcon={<HiCreditCard/>}
           href='/payments' 
           aTag='Payments'
+        />
+
+        <NavLink
+          location='roi'
+          navIcon={<FaChartLine/>}
+          href='/roi' 
+          aTag='ROI'
         />
 
         <NavLink
